@@ -1,7 +1,1 @@
-# Сложно сосредоточиться
-
-Адаптивная страница о концентрации внимания. Поддерживает светлую, тёмную и системную темы.
-
-Для локального просмотра откройте `index.html` в браузере.
-
-[Репозиторий проекта](https://github.com/renatmazurenko02-max/slozhno-sosredotochitsya-ad)
+https://github.com/renatmazurenko02-max/slozhno-sosredotochitsya-ad
